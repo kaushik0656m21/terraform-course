@@ -1,2 +1,2 @@
 print('hello n8n')
-print('hello')
+print('hello').
